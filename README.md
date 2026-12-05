@@ -13,7 +13,7 @@ Reach me @ <a href="mailto:haozeli2025@gmail.com"><img src="https://upload.wikim
 
 <!--START_SECTION:obsidian-->
 🔮 Time @Obsidian · **6 hrs 0 mins** in the last 7 days
-<!-- activity-updated-at: 2026-12-05T09:43:12Z -->
+<!-- activity-updated-at: 2026-12-05T18:53:46Z -->
 <!--END_SECTION:obsidian-->
 
 <!-- Updated automatically. Edit outside these markers to keep your changes. -->
@@ -41,7 +41,7 @@ Reach me @ <a href="mailto:haozeli2025@gmail.com"><img src="https://upload.wikim
 <!--START_SECTION:waka-->
 ```txt
 Last 7 days (including today)
-2026-11-29 - 2026-12-05 (Asia/Shanghai)
+2026-11-30 - 2026-12-06 (Asia/Shanghai)
 Total Time: 7 hrs 15 mins
 
 Editors
