@@ -13,7 +13,7 @@ Reach me @ <a href="mailto:haozeli2025@gmail.com"><img src="https://upload.wikim
 
 <!--START_SECTION:obsidian-->
 🔮 Time @Obsidian · **2 hrs 47 mins** in the last 7 days
-<!-- activity-updated-at: 2026-12-07T23:11:54Z -->
+<!-- activity-updated-at: 2026-12-08T08:30:29Z -->
 <!--END_SECTION:obsidian-->
 
 <!-- Updated automatically. Edit outside these markers to keep your changes. -->
@@ -42,18 +42,18 @@ Reach me @ <a href="mailto:haozeli2025@gmail.com"><img src="https://upload.wikim
 ```txt
 Last 7 days (including today)
 2026-12-02 - 2026-12-08 (Asia/Shanghai)
-Total Time: 4 hrs 2 mins
+Total Time: 4 hrs 58 mins
 
 Editors
-Codex: 1 hr 14 mins
-VS Code: 0 secs
+Codex: 1 hr 23 mins
+VS Code: 47 mins
 
 Languages
-Other       1 hr 31 mins  ████████░░░░░░░░░░░░   37.62%
-Markdown     1 hr 1 mins  █████░░░░░░░░░░░░░░░   25.47%
-HTML             43 mins  ████░░░░░░░░░░░░░░░░   17.98%
-TeX              33 mins  ███░░░░░░░░░░░░░░░░░   13.90%
-BibTeX           12 mins  █░░░░░░░░░░░░░░░░░░░    5.02%
+Other       1 hr 51 mins  ███████░░░░░░░░░░░░░   37.26%
+Markdown     1 hr 3 mins  ████░░░░░░░░░░░░░░░░   21.25%
+HTML             43 mins  ███░░░░░░░░░░░░░░░░░   14.58%
+TeX              33 mins  ██░░░░░░░░░░░░░░░░░░   11.27%
+C                29 mins  ██░░░░░░░░░░░░░░░░░░    9.85%
 ```
 <!--END_SECTION:waka-->
 
