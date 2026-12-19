@@ -13,7 +13,7 @@ Reach me @ <a href="mailto:haozeli2025@gmail.com"><img src="https://upload.wikim
 
 <!--START_SECTION:obsidian-->
 🔮 Time @Obsidian · **17 hrs 38 mins** in the last 7 days
-<!-- activity-updated-at: 2026-12-19T08:28:15Z -->
+<!-- activity-updated-at: 2026-12-19T14:32:24Z -->
 <!--END_SECTION:obsidian-->
 
 <!-- Updated automatically. Edit outside these markers to keep your changes. -->
@@ -50,10 +50,10 @@ VS Code: 2 hrs 4 mins
 
 Languages
 Markdown   9 hrs 10 mins  █████████░░░░░░░░░░░   45.25%
-Other      8 hrs 33 mins  ████████░░░░░░░░░░░░   42.27%
+Other      8 hrs 29 mins  ████████░░░░░░░░░░░░   41.92%
 C                48 mins  █░░░░░░░░░░░░░░░░░░░    4.03%
+Typst            43 mins  █░░░░░░░░░░░░░░░░░░░    3.60%
 Python           43 mins  █░░░░░░░░░░░░░░░░░░░    3.56%
-Typst            39 mins  █░░░░░░░░░░░░░░░░░░░    3.26%
 ```
 <!--END_SECTION:waka-->
 
