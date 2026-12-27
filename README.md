@@ -12,8 +12,8 @@ Reach me @ <a href="mailto:haozeli2025@gmail.com"><img src="https://upload.wikim
 #### 📝 Recent Posts
 
 <!--START_SECTION:obsidian-->
-🔮 Time @Obsidian · **37 hrs 35 mins** in the last 7 days
-<!-- activity-updated-at: 2026-12-26T23:57:23Z -->
+🔮 Time @Obsidian · **55 hrs 2 mins** in the last 7 days
+<!-- activity-updated-at: 2026-12-27T06:24:02Z -->
 <!--END_SECTION:obsidian-->
 
 <!-- Updated automatically. Edit outside these markers to keep your changes. -->
@@ -42,18 +42,18 @@ Reach me @ <a href="mailto:haozeli2025@gmail.com"><img src="https://upload.wikim
 ```txt
 Last 7 days (including today)
 2026-12-21 - 2026-12-27 (Asia/Shanghai)
-Total Time: 40 hrs 55 mins
+Total Time: 63 hrs 18 mins
 
 Editors
 Codex: 2 mins
 VS Code: 3 mins
 
 Languages
-Other     13 hrs 54 mins  ███████░░░░░░░░░░░░░   34.00%
-Python    12 hrs 54 mins  ██████░░░░░░░░░░░░░░   31.56%
-Markdown  11 hrs 30 mins  ██████░░░░░░░░░░░░░░   28.12%
-Smarty     2 hrs 33 mins  █░░░░░░░░░░░░░░░░░░░    6.23%
-Typst             2 mins  ░░░░░░░░░░░░░░░░░░░░    0.09%
+Other     29 hrs 28 mins  █████████░░░░░░░░░░░   46.55%
+Markdown  15 hrs 35 mins  █████░░░░░░░░░░░░░░░   24.63%
+Python    15 hrs 24 mins  █████░░░░░░░░░░░░░░░   24.34%
+Smarty     2 hrs 33 mins  █░░░░░░░░░░░░░░░░░░░    4.03%
+C++              10 mins  ░░░░░░░░░░░░░░░░░░░░    0.28%
 ```
 <!--END_SECTION:waka-->
 
